@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Parallel Threat Intelligence Search Engine
 
 ## Overview
@@ -356,3 +357,7 @@ It demonstrates how theoretical parallel programming concepts can be applied to 
 Eridjon Krrashi
 
 Parallel Programming Project — 2026
+=======
+# parallel-threat-intelligence-search-engine
+High-performance parallel search and indexing engine for cybersecurity threat intelligence analysis using multithreading and multiprocessing in Python.
+>>>>>>> 00cefcabf6bff0dd72f4ef63c84b909b00498b05
