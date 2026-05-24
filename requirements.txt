@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+matplotlib
+pandas
+lxml
+psutil
+tabulate
